@@ -1,0 +1,13 @@
+# 私有原件应放在仓库外；这些路径和常见二进制防止误加到公开提交。
+/private/
+/papers/
+/reference_presentations/
+/experiments/raw/
+*.pdf
+*.pptx
+*.ppt
+*.zip
+*.bag
+*.db3
+*.mcap
+__pycache__/
